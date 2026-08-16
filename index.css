@@ -1,0 +1,63 @@
+body {
+    
+    color: white;
+    font-family: "Karla", sans-serif;
+    background: #1a1f2b;
+}
+
+.container {
+    background-color: #1c2430;
+    width: 500px;
+    margin: 80px auto;
+    padding: 40px;
+}
+
+
+h1 {
+    font-size: 45px;
+}
+
+h1 span {
+    color: #10B981;
+    display: block;
+}
+
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+
+button {
+    background-color:#10B981;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+hr {
+    margin-top: 35px;
+    margin-bottom: 30px;
+}
+
+
+
+.passwords {
+    display: flex;
+    gap: 20px;
+}
+
+.password-box {
+    background-color: #263548;
+    color: #4ade80;
+    width: 220px;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
